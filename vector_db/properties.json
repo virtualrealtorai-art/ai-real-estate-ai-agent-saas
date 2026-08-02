@@ -1,0 +1,28 @@
+{
+  "backend": "faiss",
+  "dimension": 384,
+  "count": 20,
+  "fingerprint": "2be74e89cea98c8ce951f5d772b2f4712acd50fd81fa6bb8c2358fdb62691144",
+  "property_ids": [
+    "MPR-1001",
+    "MPR-1002",
+    "MPR-1003",
+    "MPR-1004",
+    "MPR-1005",
+    "MPR-1006",
+    "MPR-1007",
+    "MPR-1008",
+    "MPR-1009",
+    "MPR-1010",
+    "MPR-1011",
+    "MPR-1012",
+    "MPR-1013",
+    "MPR-1014",
+    "MPR-1015",
+    "MPR-1016",
+    "MPR-1017",
+    "MPR-1018",
+    "MPR-1019",
+    "MPR-1020"
+  ]
+}
